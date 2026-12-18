@@ -1,0 +1,55 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.intoorbit.spectrum'
+    compileSdk 34
+
+    buildFeatures {
+        buildConfig false
+    }
+
+    defaultConfig {
+        applicationId 'org.intoorbit.spectrum.reconstruction'
+        minSdk 21
+        targetSdk 33
+        versionCode 32
+        versionName '1.1.3'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+            java.srcDirs = ['src/main/java']
+            res.srcDirs = ['src/main/res']
+            assets.srcDirs = ['src/main/assets']
+        }
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('../8dmusic-kt/docs/signing/8dmusic-native-release.jks')
+            storePassword System.getenv('SPATIAL8D_KEYSTORE_PASSWORD')
+            keyAlias 'spatial8d'
+            keyPassword System.getenv('SPATIAL8D_KEYSTORE_PASSWORD')
+        }
+    }
+
+    buildTypes {
+        debug {
+            // Keep the debug build installable next to the original Spectroid apk.
+            applicationIdSuffix '.debug'
+        }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+}
+
+dependencies {
+    implementation files('libs/JTransforms-3.0.jar', 'libs/JLargeArrays-1.2.jar')
+    testImplementation 'junit:junit:4.13.2'
+}
+

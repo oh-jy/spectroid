@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_ncsS1565B">#0089bf</color>
+    <color name="cyan_ncsS2060B50G">#009799</color>
+    <color name="gray3">#333333</color>
+    <color name="gray6">#666666</color>
+    <color name="gray9">#999999</color>
+    <color name="green_ncsS1565G">#00a46a</color>
+    <color name="grow_ncsS1075G50Y">#9db900</color>
+    <color name="ic_launcher_background">#333333</color>
+    <color name="orange_ncsS0585Y50R">#ff7400</color>
+    <color name="purple_ncsS2050R50B">#a16daf</color>
+    <color name="red_ncsS1080R">#c40a34</color>
+    <color name="yellow_ncsS0580Y">#ffd200</color>
+</resources>

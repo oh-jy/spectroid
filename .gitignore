@@ -1,0 +1,60 @@
+.gradle/
+build/
+**/build/
+
+# Local signing material and credentials
+docs/signing/
+*.jks
+*.keystore
+*.p12
+password.txt
+
+# Extracted installer and downloaded reverse-engineering tools
+spectroid-base.apk
+tools/jadx.zip
+tools/apktool.jar
+tools/lib/
+tools/jtransforms-*.jar
+tools/jtransforms-*-sources.jar
+tools/jtransforms-*-src/
+tools/jtransforms-src/
+tools/fft-check-classes/
+tools/fft-check-classes-*/
+
+# Device filesystem dumps are local incident evidence, not source artifacts
+bug-reports/**/FS/
+bug-reports/**/*.zip
+
+# Decompiled binary payloads can be regenerated from the ignored base APK
+decompiled/classes.dex
+extract/classes.dex
+extract/resources.arsc
+
+# Local tool caches and generated Python bytecode
+tools/__pycache__/
+**/__pycache__/
+*.pyc
+
+# IDE and local machine files
+.idea/
+*.iml
+local.properties
+
+# Local test output and transient logs
+*.log
+*.tmp
+
+# Local-only reverse-engineering, evidence, tools and prototype files
+decompiled/
+extract/
+screenshots/
+bug-reports/
+tools/
+docs/research/
+docs/reverse-engineering/
+docs/validation/ui-dumps/
+store/
+i18n/
+components/
+uni_modules/
+AGENTS.md

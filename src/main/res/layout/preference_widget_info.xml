@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/preference_info_button"
+    android:layout_width="36dp"
+    android:layout_height="36dp"
+    android:background="?android:attr/selectableItemBackgroundBorderless"
+    android:contentDescription="@string/pref_info_content_description"
+    android:focusable="false"
+    android:focusableInTouchMode="false"
+    android:src="@drawable/ic_action_info" />

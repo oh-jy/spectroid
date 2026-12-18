@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/pref_cat_language_title">
+        <ListPreference android:entries="@array/pref_language_names" android:title="@string/pref_language_title" android:key="@string/pref_language_key" android:summary="%s" android:defaultValue="system" android:entryValues="@array/pref_language_values" />
+    </PreferenceCategory>
+    <SwitchPreference android:title="@string/pref_subtractDc_title" android:key="@string/pref_subtractDc_key" android:summary="@string/pref_subtractDc_summary" android:defaultValue="@string/pref_subtractDc_default" />
+    <PreferenceCategory android:title="@string/pref_cat_diagnostic_title">
+        <ListPreference android:entries="@array/pref_testSignal_names" android:title="@string/pref_testSignal_title" android:key="@string/pref_testSignal_key" android:summary="%s" android:defaultValue="@string/pref_testSignal_default" android:entryValues="@array/pref_testSignal_values" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+        android:clipToPadding="false"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/diagnostic_report_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingMultiplier="1.15"
+                android:textColor="#EBEBEB"
+                android:textIsSelectable="true"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/diagnostic_report_images_missing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_dialog_section"
+                android:text="@string/diagnostic_report_images_missing"
+                android:textColor="#AAAAAA"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/diagnostic_report_spectrum_section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/diagnostic_report_spectrum_title"
+                    android:textColor="#82DCFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+                <FrameLayout
+                    android:id="@+id/diagnostic_report_spectrum_surface"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:adjustViewBounds="true"
+                    android:background="@drawable/bg_dialog_section"
+                    android:clipToPadding="true">
+                    <ImageView
+                        android:id="@+id/diagnostic_report_spectrum_image"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:adjustViewBounds="true"
+                        android:contentDescription="@string/diagnostic_attachment_spectrum_image"
+                        android:scaleType="fitCenter" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/diagnostic_report_waterfall_section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/diagnostic_report_waterfall_title"
+                    android:textColor="#82DCFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+                <FrameLayout
+                    android:id="@+id/diagnostic_report_waterfall_surface"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:adjustViewBounds="true"
+                    android:background="@drawable/bg_dialog_section"
+                    android:clipToPadding="true">
+                    <ImageView
+                        android:id="@+id/diagnostic_report_waterfall_image"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:adjustViewBounds="true"
+                        android:contentDescription="@string/diagnostic_attachment_waterfall_image"
+                        android:scaleType="fitCenter" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_dialog_section"
+        android:divider="@drawable/bg_dialog_section"
+        android:showDividers="middle">
+        <Button
+            android:id="@+id/diagnostic_share_image_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="@string/diagnostic_share_image_short"
+            android:textColor="#82DCFF"
+            android:textAllCaps="false"
+            android:textSize="13sp" />
+        <Button
+            android:id="@+id/diagnostic_share_json_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="@string/diagnostic_share_json_short"
+            android:textColor="#82DCFF"
+            android:textAllCaps="false"
+            android:textSize="13sp" />
+        <Button
+            android:id="@+id/diagnostic_share_text_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="@string/diagnostic_share_text_short"
+            android:textColor="#82DCFF"
+            android:textAllCaps="false"
+            android:textSize="13sp" />
+    </LinearLayout>
+</LinearLayout>

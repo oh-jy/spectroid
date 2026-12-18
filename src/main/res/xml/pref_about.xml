@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/pref_cat_about_title">
+        <Preference android:title="@string/pref_about_title" android:key="@string/pref_about_key" android:summary="@string/pref_about_summary" />
+        <Preference android:title="@string/pref_version_title" android:key="@string/pref_version_key" android:summary="?" />
+        <Preference android:title="@string/pref_openSourceLicenses_title" android:key="@string/pref_openSourceLicenses_key" />
+    </PreferenceCategory>
+</PreferenceScreen>

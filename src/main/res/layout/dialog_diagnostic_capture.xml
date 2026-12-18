@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="14dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <Spinner android:id="@+id/diagnostic_preset" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+            <ImageButton android:id="@+id/diagnostic_preset_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <Spinner android:id="@+id/diagnostic_location_preset" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+            <ImageButton android:id="@+id/diagnostic_location_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <Spinner android:id="@+id/diagnostic_window_preset" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+            <ImageButton android:id="@+id/diagnostic_window_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <Spinner android:id="@+id/diagnostic_device_preset" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+            <ImageButton android:id="@+id/diagnostic_device_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <EditText android:id="@+id/diagnostic_problem_type" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="@string/diagnostic_problem_type_hint" />
+            <ImageButton android:id="@+id/diagnostic_problem_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <Spinner android:id="@+id/diagnostic_duration" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+            <ImageButton android:id="@+id/diagnostic_duration_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/diagnostic_custom_duration_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:visibility="gone">
+            <EditText android:id="@+id/diagnostic_custom_duration" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="@string/diagnostic_custom_duration_hint" android:inputType="number" />
+            <ImageButton android:id="@+id/diagnostic_custom_duration_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <EditText android:id="@+id/diagnostic_location" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="@string/diagnostic_location_hint" android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:visibility="gone" android:id="@+id/diagnostic_window_field_row">
+            <EditText android:id="@+id/diagnostic_window_state" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="@string/diagnostic_window_hint" />
+            <ImageButton android:id="@+id/diagnostic_window_field_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:visibility="gone" android:id="@+id/diagnostic_device_field_row">
+            <EditText android:id="@+id/diagnostic_device_state" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="@string/diagnostic_device_state_hint" />
+            <ImageButton android:id="@+id/diagnostic_device_field_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <EditText android:id="@+id/diagnostic_note" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="@string/diagnostic_note_hint" />
+            <ImageButton android:id="@+id/diagnostic_note_info" android:layout_width="36dp" android:layout_height="36dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/pref_info_content_description" android:src="@drawable/ic_action_info" />
+        </LinearLayout>
+        <TextView android:id="@+id/diagnostic_capture_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_dialog_section" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

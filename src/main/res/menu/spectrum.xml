@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_action_clear" android:id="@id/action_hide_marker" android:title="@string/action_hideMarker" android:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_action_pause" android:id="@id/action_pause" android:title="@string/action_pause" android:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_action_tools" android:id="@id/menu_spectrum_tools" android:title="@string/menu_spectrum_tools" android:showAsAction="never">
+        <menu>
+            <item android:id="@id/action_reset_max_hold" android:title="@string/action_resetMaxHold" />
+            <item android:id="@id/action_copy_marker_reading" android:title="@string/action_copyMarkerReading" />
+            <item android:id="@id/action_toggle_marker_lock" android:title="@string/action_lockMarker" />
+            <item android:id="@id/action_set_second_marker" android:title="@string/action_setSecondMarker" />
+            <item android:id="@id/action_clear_second_marker" android:title="@string/action_clearSecondMarker" />
+        </menu>
+    </item>
+    <item android:icon="@drawable/ic_action_export" android:id="@id/menu_export_tools" android:title="@string/menu_export_tools" android:showAsAction="never">
+        <menu>
+            <item android:id="@id/action_share_screenshot" android:title="@string/action_shareScreenshot" />
+            <item android:id="@id/action_export_csv" android:title="@string/action_exportCsv" />
+            <item android:id="@id/action_export_json" android:title="@string/action_exportJson" />
+        </menu>
+    </item>
+    <item android:icon="@drawable/ic_action_diagnose" android:id="@id/menu_diagnostic_tools" android:title="@string/menu_diagnostic_tools" android:showAsAction="never">
+        <menu>
+            <item android:id="@id/action_show_diagnostics" android:title="@string/action_showDiagnostics" />
+            <item android:id="@id/action_start_diagnostic_capture" android:title="@string/action_startDiagnosticCapture" />
+            <item android:id="@id/action_diagnostic_history" android:title="@string/action_diagnosticHistory" />
+            <item android:id="@id/action_diagnostic_guide" android:title="@string/action_diagnosticGuide" />
+        </menu>
+    </item>
+    <item android:id="@id/action_settings" android:title="@string/action_settings" android:showAsAction="never" />
+</menu>
